@@ -1,0 +1,1 @@
+Oracle SQL & PL/SQL based Billing, Inventory Management and Sales Analytics project featuring automated billing, GST calculations, stock tracking, customer loyalty, triggers, stored procedures, packages and sales reporting.
